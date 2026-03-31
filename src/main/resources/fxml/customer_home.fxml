@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.fooddelivery.ui.CustomerHomeController"
+            prefWidth="800" prefHeight="600"
+            style="-fx-background-color: #f5f5f5;">
+
+    <!-- Top bar -->
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="16"
+              style="-fx-background-color: #e74c3c; -fx-padding: 14;">
+            <Label text="FoodExpress"
+                   style="-fx-font-size: 20px; -fx-font-weight: bold;
+                          -fx-text-fill: white;"/>
+            <HBox HBox.hgrow="ALWAYS"/>
+            <Label fx:id="welcomeLabel"
+                   style="-fx-text-fill: white; -fx-font-size: 13px;"/>
+            <Button text="My Orders" onAction="#handleViewOrders"
+                    style="-fx-background-color: white; -fx-text-fill: #e74c3c;"/>
+            <Button text="Logout" onAction="#handleLogout"
+                    style="-fx-background-color: transparent;
+                           -fx-text-fill: white; -fx-border-color: white;
+                           -fx-border-radius: 4;"/>
+        </HBox>
+    </top>
+
+    <!-- Main content -->
+    <center>
+        <VBox spacing="12" style="-fx-padding: 20;">
+
+            <!-- Search and filter bar -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="searchField" promptText="Search restaurants..."
+                           prefWidth="300" prefHeight="36"/>
+                <ComboBox fx:id="sortComboBox" prefWidth="160" prefHeight="36"/>
+                <Button text="Search" prefHeight="36"
+                        style="-fx-background-color: #e74c3c; -fx-text-fill: white;
+                               -fx-background-radius: 4;"
+                        onAction="#handleSearch"/>
+            </HBox>
+
+            <!-- Restaurant list -->
+            <Label text="Restaurants near you"
+                   style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+            <ListView fx:id="restaurantListView" prefHeight="400"/>
+
+        </VBox>
+    </center>
+</BorderPane>

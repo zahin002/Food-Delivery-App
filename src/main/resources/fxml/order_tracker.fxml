@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.fooddelivery.ui.OrderTrackerController"
+            prefWidth="700" prefHeight="500">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="16"
+              style="-fx-background-color: #e74c3c; -fx-padding: 14;">
+            <Button text="← Back" onAction="#handleBack"
+                    style="-fx-background-color: transparent;
+                           -fx-text-fill: white; -fx-border-color: white;
+                           -fx-border-radius: 4;"/>
+            <Label text="My Orders"
+                   style="-fx-font-size: 18px; -fx-font-weight: bold;
+                          -fx-text-fill: white;"/>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="12" style="-fx-padding: 20;">
+            <ListView fx:id="ordersListView" prefHeight="400"/>
+        </VBox>
+    </center>
+</BorderPane>

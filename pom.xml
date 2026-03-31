@@ -48,6 +48,13 @@
       <version>4.0.2</version>
     </dependency>
 
+    <!-- needed for JAXB XML binding in Java 17 -->
+    <dependency>
+      <groupId>jakarta.xml.bind</groupId>
+      <artifactId>jakarta.xml.bind-api</artifactId>
+      <version>4.0.0</version>
+    </dependency>
+
     <!-- JUnit: for testing (optional but good practice) -->
     <dependency>
       <groupId>junit</groupId>

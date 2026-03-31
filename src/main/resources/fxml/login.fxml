@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.fooddelivery.ui.LoginController"
+      alignment="CENTER" spacing="16"
+      style="-fx-background-color: #f5f5f5;"
+      prefWidth="420" prefHeight="500">
+
+    <padding><Insets top="50" right="50" bottom="50" left="50"/></padding>
+
+    <!-- Title -->
+    <Label text="FoodExpress" style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #e74c3c;"/>
+    <Label text="Sign in to your account" style="-fx-font-size: 14px; -fx-text-fill: #666;"/>
+
+    <!-- Error message (hidden by default) -->
+    <Label fx:id="errorLabel" text=""
+           style="-fx-text-fill: red; -fx-font-size: 12px;"
+           wrapText="true"/>
+
+    <!-- Email -->
+    <VBox spacing="4">
+        <Label text="Email"/>
+        <TextField fx:id="emailField" promptText="Enter your email"
+                   prefWidth="320"/>
+    </VBox>
+
+    <!-- Password -->
+    <VBox spacing="4">
+        <Label text="Password"/>
+        <PasswordField fx:id="passwordField" promptText="Enter your password"
+                       prefWidth="320"/>
+    </VBox>
+
+    <!-- Login button -->
+    <Button fx:id="loginButton" text="Login"
+            prefWidth="320" prefHeight="40"
+            style="-fx-background-color: #e74c3c; -fx-text-fill: white;
+                   -fx-font-size: 14px; -fx-background-radius: 6;"
+            onAction="#handleLogin"/>
+
+    <Label text="─────── or ───────" style="-fx-text-fill: #aaa;"/>
+
+    <!-- Register button -->
+    <Button text="Create an Account"
+            prefWidth="320" prefHeight="40"
+            style="-fx-background-color: transparent; -fx-border-color: #e74c3c;
+                   -fx-text-fill: #e74c3c; -fx-font-size: 14px;
+                   -fx-background-radius: 6; -fx-border-radius: 6;"
+            onAction="#handleGoToRegister"/>
+
+</VBox>

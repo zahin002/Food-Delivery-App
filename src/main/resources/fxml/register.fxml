@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.fooddelivery.ui.RegisterController"
+      alignment="CENTER" spacing="12"
+      style="-fx-background-color: #f5f5f5;"
+      prefWidth="420" prefHeight="600">
+
+    <padding><Insets top="40" right="50" bottom="40" left="50"/></padding>
+
+    <Label text="Create Account"
+           style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="errorLabel" text=""
+           style="-fx-text-fill: red; -fx-font-size: 12px;" wrapText="true"/>
+
+    <VBox spacing="4">
+        <Label text="Full Name"/>
+        <TextField fx:id="nameField" promptText="Your full name" prefWidth="320"/>
+    </VBox>
+
+    <VBox spacing="4">
+        <Label text="Email"/>
+        <TextField fx:id="emailField" promptText="Email address" prefWidth="320"/>
+    </VBox>
+
+    <VBox spacing="4">
+        <Label text="Password"/>
+        <PasswordField fx:id="passwordField" promptText="Min 6 characters" prefWidth="320"/>
+    </VBox>
+
+    <VBox spacing="4">
+        <Label text="Phone"/>
+        <TextField fx:id="phoneField" promptText="Phone number" prefWidth="320"/>
+    </VBox>
+
+    <VBox spacing="4">
+        <Label text="Delivery Address"/>
+        <TextField fx:id="addressField" promptText="Your address" prefWidth="320"/>
+    </VBox>
+
+    <VBox spacing="4">
+        <Label text="I am registering as a"/>
+        <ComboBox fx:id="roleComboBox" prefWidth="320"/>
+    </VBox>
+
+    <Button text="Register"
+            prefWidth="320" prefHeight="40"
+            style="-fx-background-color: #e74c3c; -fx-text-fill: white;
+                   -fx-font-size: 14px; -fx-background-radius: 6;"
+            onAction="#handleRegister"/>
+
+    <Button text="Back to Login"
+            prefWidth="320"
+            style="-fx-background-color: transparent; -fx-text-fill: #666;"
+            onAction="#handleBack"/>
+</VBox>
